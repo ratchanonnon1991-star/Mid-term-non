@@ -15,8 +15,7 @@ export default function Detaihomepage() {
 
 
 <div>
-<p>{title}</p>
-<p>{detail}</p>
+
 </div>
 
 

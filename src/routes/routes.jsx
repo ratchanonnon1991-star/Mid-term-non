@@ -3,7 +3,6 @@ import { createBrowserRouter } from "react-router";
 import RootHomepage from "../components/RootHomepage";
 import Homepage from "../pages/Homepage";
 import Create from "../pages/Create";
-import Users from "../pages/Users";
 
 export const router = createBrowserRouter([
 {
